@@ -1,0 +1,15 @@
+[user]
+    name = Your Name
+    email = your.email@example.com
+[core]
+    editor = nano
+[merge]
+    conflictstyle = diff3
+[init]
+    defaultBranch = main
+[pull]
+    rebase = false
+[push]
+    default = simple
+[color]
+    ui = auto

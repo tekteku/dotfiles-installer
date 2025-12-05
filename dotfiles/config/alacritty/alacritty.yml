@@ -1,0 +1,10 @@
+window:
+  padding:
+    x: 6
+    y: 6
+font:
+  size: 12.0
+colors:
+  primary:
+    background: "0x0d1117"
+    foreground: "0xc9d1d9"
